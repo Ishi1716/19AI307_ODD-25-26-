@@ -37,8 +37,8 @@ To implement a Java program demonstrating the concept of **access specifiers**, 
 ```
 /*
 Program to implement Access Specifiers using Java
-Developed by: H AARON
-RegisterNumber: 212223040001
+Developed by: I S ISHITA
+RegisterNumber: 212224220038
 */
 ```
 
