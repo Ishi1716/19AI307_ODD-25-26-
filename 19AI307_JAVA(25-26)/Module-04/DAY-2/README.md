@@ -44,10 +44,18 @@ b. Access the singleton instance of MasterPowerSwitch using getInstance().
 c. Call logAccess() on the instance to increment and retrieve the total access count.
 d. Print the message: [PlayerName] accessed Master Power Switch. Total accesses so far: [count].
 
+5. End the program.
 
+
+
+
+## PROGRAM:
+ ```
+/*
 Program to implement a SOLID Principles in Java Program
 Developed by: I S ISHITA
 RegisterNumber: 212224220038
+
 */
 ```
 
@@ -103,3 +111,5 @@ public class prog {
 
 ## RESULT:
 The program ensures a single shared instance, incrementing and displaying the total access count for each player.
+
+
